@@ -1,14 +1,17 @@
-<!-- SPDX-FileCopyrightText: 2023-2026 Sebastien Rousseau -->
-<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<!-- SPDX-License-Identifier: MIT -->
 <footer class="site-footer">
-  <div class="footer-links">
-    <a href="/getting-started/">Get started</a>
-    <a href="/examples/">Examples</a>
-    <a href="/playground/">Playground</a>
-    <a href="/docs/api/">API</a>
-    <a href="/guides/">Guides</a>
-    <a href="https://github.com/sebastienrousseau/sine-wave-generator" target="_blank" rel="noopener noreferrer">GitHub</a>
+  <div class="footer-inner">
+    <nav aria-label="Footer">
+      <ul class="footer-links">
+        {{#if foot_1_label}}<li><a href="{{foot_1_url}}">{{foot_1_label}}</a></li>{{/if}}
+        {{#if foot_2_label}}<li><a href="{{foot_2_url}}">{{foot_2_label}}</a></li>{{/if}}
+        {{#if foot_3_label}}<li><a href="{{foot_3_url}}">{{foot_3_label}}</a></li>{{/if}}
+        {{#if foot_4_label}}<li><a href="{{foot_4_url}}">{{foot_4_label}}</a></li>{{/if}}
+        {{#if foot_5_label}}<li><a href="{{foot_5_url}}">{{foot_5_label}}</a></li>{{/if}}
+        {{#if foot_6_label}}<li><a href="{{foot_6_url}}">{{foot_6_label}}</a></li>{{/if}}
+      </ul>
+    </nav>
+    <p class="footer-copy">&copy; {{copyright_year}} {{copyright_holder}}.{{#if licence_note}} {{licence_note}}{{/if}}</p>
+    <p class="footer-credit">Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a></p>
   </div>
-  <p>&copy; 2026 Sine Wave Generator. All rights reserved. Licensed under Apache-2.0.</p>
-  <p>Built with the <a class="made-with-ssg" href="https://docs.static-site-generator.com/ssg/">Static Site Generator (ssg)</a>.</p>
 </footer>

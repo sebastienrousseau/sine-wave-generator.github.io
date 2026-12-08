@@ -1,15 +1,9 @@
 {{#extends "base"}}
 {{#block "main"}}
-<!-- SPDX-FileCopyrightText: 2023-2026 Sebastien Rousseau -->
-<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
-<section class="section" id="not-found">
-  <div class="section-header">
-    <h1>Page not found</h1>
-    {{!content}}
-  </div>
-  <div class="cta-row">
-    <a class="cta" href="/">Home</a>
-    <a class="btn-secondary" href="/getting-started/">Get started</a>
-  </div>
+<section class="section not-found">
+  {{!content}}
+  <p class="cta-row">
+    <a class="button" href="{{site_path}}">{{home_label}}</a>
+  </p>
 </section>
 {{/block}}

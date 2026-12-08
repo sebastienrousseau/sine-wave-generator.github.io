@@ -3,7 +3,7 @@ title: "Examples - Sine Wave Generator"
 description: "Explore curated sine wave demos for backgrounds, UI accents, data visuals, and interactive motion, built with the Sine Wave Generator library."
 author: "Sebastien Rousseau"
 date: "2026-07-05"
-layout: "examples"
+layout: "page"
 language: "en"
 hreflang: "en"
 locale: "en_US"
@@ -14,10 +14,64 @@ short_name: "Sine Wave"
 schema: "page"
 changefreq: "monthly"
 news_publication_date: "2026-07-05"
-banner_alt: "Sine Wave Generator logo"
-item_pub_date: "Sun, 05 Jul 2026 00:00:00 +0000"
-last_build_date: "Sun, 05 Jul 2026 00:00:00 +0000"
 robots: "index, follow"
+brand_name: "Sine Wave Generator"
+brand_logo: "https://cloudcdn.pro/clients/sinewavegenerator/v1/logos/sinewavegenerator.svg"
+og_type: "website"
+img_origin: "https://cloudcdn.pro"
+icon_ico: "https://cloudcdn.pro/clients/sinewavegenerator/v1/256x256.ico"
+icon_svg: "https://cloudcdn.pro/clients/sinewavegenerator/v1/logos/sinewavegenerator.svg"
+touch_icon: "https://cloudcdn.pro/clients/sinewavegenerator/v1/icons/180x180.png"
+social_image: "https://cloudcdn.pro/clients/sinewavegenerator/v1/icons/512x512.png"
+social_image_alt: "Sine Wave Generator logo"
+theme_color_light: "#f8fafc"
+theme_color_dark: "#020617"
+nav_1_label: "Home"
+nav_1_url: "/"
+nav_2_label: "Get started"
+nav_2_url: "/getting-started/"
+nav_3_label: "React"
+nav_3_url: "/react-quickstart/"
+nav_4_label: "Examples"
+nav_4_url: "/examples/"
+nav_5_label: "Playground"
+nav_5_url: "/playground/"
+nav_6_label: "API"
+nav_6_url: "/docs/api/"
+nav_7_label: "Guides"
+nav_7_url: "/guides/"
+nav_8_label: "Showcase"
+nav_8_url: "/showcase/"
+repo_label: "GitHub"
+repo_url: "https://github.com/sebastienrousseau/sine-wave-generator"
+cta_label: "Get started"
+cta_url: "/getting-started/"
+foot_1_label: "Get started"
+foot_1_url: "/getting-started/"
+foot_2_label: "Examples"
+foot_2_url: "/examples/"
+foot_3_label: "Playground"
+foot_3_url: "/playground/"
+foot_4_label: "API"
+foot_4_url: "/docs/api/"
+foot_5_label: "Guides"
+foot_5_url: "/guides/"
+foot_6_label: "GitHub"
+foot_6_url: "https://github.com/sebastienrousseau/sine-wave-generator"
+copyright_year: "2026"
+copyright_holder: "Sine Wave Generator"
+licence_note: "Licensed under Apache-2.0."
+home_label: "Home"
+app_name: "Sine Wave Generator"
+app_description: "A ~3KB gzipped, zero-runtime-dependency JavaScript library for rendering animated sine waves on HTML5 Canvas, with an optional Web Audio API audio-reactivity layer and an optional React hook."
+app_version: "0.0.3"
+app_download_url: "https://www.npmjs.com/package/@sebastienrousseau/sine-wave-generator"
+app_license_url: "https://www.apache.org/licenses/LICENSE-2.0"
+script_1: "/vendor/sine-wave-generator/0.0.3/sine-wave-generator.js"
+script_3: "/vendor/sine-wave-generator/0.0.3/example.js"
+script_2: "/vendor/sine-wave-generator/0.0.3/audio-sync.js"
+brand_logo_alt: "Sine Wave Generator logo"
+script_4: "/js/motion.js"
 ---
 <section class="section" id="examples-hero">
 <div class="section-header">
@@ -54,7 +108,7 @@ autocomplete="off"
 <article class="card" data-example="basicWave" id="basicWave">
 <h3>Basic wave</h3>
 <p>Single wave with default gradient stroke.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="sineCanvasBasic"
 aria-label="Basic wave"
@@ -63,7 +117,7 @@ aria-label="Basic wave"
 <article class="card" data-example="layeredWaves" id="layeredWaves">
 <h3>Layered waves</h3>
 <p>Stack multiple waves for depth and parallax.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="sineCanvasMulti"
 aria-label="Layered waves"
@@ -76,7 +130,7 @@ id="pointerReactive"
 >
 <h3>Pointer reactive</h3>
 <p>Pointer movement shapes amplitude and wavelength.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="sineCanvasPointer"
 aria-label="Pointer reactive"
@@ -89,7 +143,7 @@ id="dynamicManagement"
 >
 <h3>Dynamic management</h3>
 <p>Programmatic add/remove of wave layers.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="sineCanvasDynamic"
 aria-label="Dynamic waves"
@@ -102,7 +156,7 @@ id="performanceMode"
 >
 <h3>Performance mode</h3>
 <p>Low-memory settings with pixel-ratio caps.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="sineCanvasPerformance"
 aria-label="Performance mode"
@@ -111,7 +165,7 @@ aria-label="Performance mode"
 <article class="card" data-example="customEasing" id="customEasing">
 <h3>Custom easing</h3>
 <p>Swap easing curves for cinematic motion.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="sineCanvasEasing"
 aria-label="Custom easing"
@@ -120,7 +174,7 @@ aria-label="Custom easing"
 <article class="card" data-example="pauseResume" id="pauseResume">
 <h3>Pause and resume</h3>
 <p>Explicit control over the render loop.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="sineCanvasPause"
 aria-label="Pause resume"
@@ -148,7 +202,7 @@ and motion that doesn't compete with your content.
 <article class="card" data-example="pulseMatrix" id="pulseMatrix">
 <h3>Pulse matrix</h3>
 <p>Grid-based interference with tempo-driven color.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="pulseMatrixCanvas"
 aria-label="Pulse matrix"
@@ -213,7 +267,7 @@ View Code
 <article class="card" data-example="dnaHelix" id="dnaHelix">
 <h3>DNA helix</h3>
 <p>Two counterphase strands with diagonal drift.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="dnaHelixCanvas"
 aria-label="DNA helix"
@@ -278,7 +332,7 @@ View Code
 <article class="card" data-example="fluidColumn" id="fluidColumn">
 <h3>Fluid column</h3>
 <p>Vertical flow with volumetric thickness.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="fluidColumnCanvas"
 aria-label="Fluid column"
@@ -343,7 +397,7 @@ View Code
 <article class="card" data-example="diagonalRain" id="diagonalRain">
 <h3>Diagonal rain</h3>
 <p>Angled strokes with tempo-locked shimmer.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="diagonalRainCanvas"
 aria-label="Diagonal rain"
@@ -412,7 +466,7 @@ id="lissajousOrbit"
 >
 <h3>Lissajous orbit</h3>
 <p>Parametric loops synced to time signature.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="lissajousOrbitCanvas"
 aria-label="Lissajous orbit"
@@ -481,7 +535,7 @@ id="waveformTerrain"
 >
 <h3>Waveform terrain</h3>
 <p>Layered horizons with depth-shifted phases.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="waveformTerrainCanvas"
 aria-label="Waveform terrain"
@@ -546,7 +600,7 @@ View Code
 <article class="card" data-example="radialBloom" id="radialBloom">
 <h3>Radial bloom</h3>
 <p>Outward pulses that peak on the downbeat.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="radialBloomCanvas"
 aria-label="Radial bloom"
@@ -611,7 +665,7 @@ View Code
 <article class="card" data-example="gradientFill" id="gradientFill">
 <h3>Gradient fill</h3>
 <p>Area under the wave filled with a linear gradient.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="gradientFillCanvas"
 aria-label="Gradient fill"
@@ -680,7 +734,7 @@ id="audioVisualizerSim"
 >
 <h3>Audio visualizer</h3>
 <p>Simulated volume-driven multi-wave display.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="audioVisualizerSimCanvas"
 aria-label="Audio visualizer simulation"
@@ -745,7 +799,7 @@ View Code
 <article class="card" data-example="verticalWave" id="verticalWave">
 <h3>Vertical wave</h3>
 <p>Rotated orientation for liquid-rising effects.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="verticalWaveCanvas"
 aria-label="Vertical wave"
@@ -810,7 +864,7 @@ View Code
 <article class="card" data-example="dashArray" id="dashArray">
 <h3>Dash array</h3>
 <p>Dotted and dashed wave lines via setLineDash.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="dashArrayCanvas"
 aria-label="Dash array wave"
@@ -875,7 +929,7 @@ View Code
 <article class="card" data-example="variableWidth" id="variableWidth">
 <h3>Variable width</h3>
 <p>Pulsing line thickness synchronized to tempo.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="variableWidthCanvas"
 aria-label="Variable width wave"
@@ -944,7 +998,7 @@ id="compositingGlow"
 >
 <h3>Compositing glow</h3>
 <p>Screen blending for neon glow effects.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="compositingGlowCanvas"
 aria-label="Compositing glow"
@@ -1009,7 +1063,7 @@ View Code
 <article class="card" data-example="zenMode" id="zenMode">
 <h3>Zen mode</h3>
 <p>Ultra-slow motion for maximum smoothness.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="zenModeCanvas"
 aria-label="Zen mode"
@@ -1073,7 +1127,7 @@ just to time.
 <article class="card" data-example="stringPhysics" id="stringPhysics">
 <h3>String physics</h3>
 <p>Tap to pluck. Damped amplitude returns to rest.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="stringPhysicsCanvas"
 aria-label="String physics"
@@ -1093,7 +1147,7 @@ id="audioSpectrogram"
 >
 <h3>Audio spectrogram</h3>
 <p>64 wave forest mapped across bass to treble.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="audioSpectrogramCanvas"
 aria-label="Audio spectrogram"
@@ -1118,7 +1172,7 @@ id="lissajousExplorer"
 >
 <h3>Lissajous explorer</h3>
 <p>Orbit knots with adjustable a:b ratios.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="lissajousExplorerCanvas"
 aria-label="Lissajous explorer"
@@ -1183,7 +1237,7 @@ View Code
 <article class="card" data-example="feedbackLoop" id="feedbackLoop">
 <h3>Feedback loops</h3>
 <p>Slow modulator controls a fast carrier.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="feedbackLoopCanvas"
 aria-label="Feedback loops"
@@ -1264,7 +1318,7 @@ id="heartbeatMonitor"
 >
 <h3>Heartbeat monitor</h3>
 <p>A stylized EKG trace — P wave, QRS spike, T wave, repeat.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="heartbeatMonitorCanvas"
 aria-label="Heartbeat monitor"
@@ -1305,7 +1359,7 @@ View Code
 <article class="card" data-example="wavePattern" id="wavePattern">
 <h3>Wave pattern</h3>
 <p>Three soft, overlapping layers for a calm background texture.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="wavePatternCanvas"
 aria-label="Wave pattern"
@@ -1348,7 +1402,7 @@ View Code
 <p>
 A voice-message-style bar waveform, driven by a speech envelope.
 </p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="voiceLineWaveCanvas"
 aria-label="Voice line wave"
@@ -1392,7 +1446,7 @@ View Code
 Pulsing rings around a mic dot, live from
 <code>AudioSync</code>.
 </p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="searchMicWaveCanvas"
 aria-label="Search mic wave"
@@ -1417,7 +1471,7 @@ id="audioVoiceWave"
 >
 <h3>Audio voice wave</h3>
 <p>A multi-band equalizer-style spectrum visualizer.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="audioVoiceWaveCanvas"
 aria-label="Audio voice wave"
@@ -1458,7 +1512,7 @@ View Code
 <article class="card" data-example="waveLoop" id="waveLoop">
 <h3>Wave loop</h3>
 <p>A closed, continuously wobbling ribbon — no start, no end.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="waveLoopCanvas"
 aria-label="Wave loop"
@@ -1501,7 +1555,7 @@ View Code
 <p>
 Record your voice, watch the live waveform, then play it back.
 </p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="voiceRecorderCanvas"
 aria-label="Voice recorder"
@@ -1512,7 +1566,7 @@ Start recording
 </button>
 <span class="status" data-record-status>Idle</span>
 </div>
-<audio class="swg-playback"
+<audio class="playback"
 data-playback
 controls
 hidden
@@ -1527,7 +1581,7 @@ View Code
 <article class="card" data-example="waveMixer" id="waveMixer">
 <h3>Wave mixer</h3>
 <p>A DJ-style crossfade between two independent waves.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="waveMixerCanvas"
 aria-label="Wave mixer"
@@ -1598,7 +1652,7 @@ id="reducedMotionDemo"
 Toggle to preview how visitors with
 <code>prefers-reduced-motion</code> see this animation.
 </p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="reducedMotionDemoCanvas"
 aria-label="Reduced motion aware"
@@ -1630,7 +1684,7 @@ id="colorSchemeDemo"
 <p>
 The built-in gradient repaints for light or dark — no rebuild.
 </p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="colorSchemeDemoCanvas"
 aria-label="Adaptive light/dark gradient"
@@ -1666,7 +1720,7 @@ done.
 <article class="card" data-example="labOcean" id="labOcean">
 <h3>The Ocean</h3>
 <p>Horizontal layering with slow tides.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="labOceanCanvas"
 aria-label="The Ocean"
@@ -1681,7 +1735,7 @@ View Code
 <article class="card" data-example="labHelix" id="labHelix">
 <h3>The Helix</h3>
 <p>Vertical strands with parallax depth.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="labHelixCanvas"
 aria-label="The Helix"
@@ -1696,7 +1750,7 @@ View Code
 <article class="card" data-example="labPulse" id="labPulse">
 <h3>The Pulse</h3>
 <p>BPM-reactive ripples with color sync.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="labPulseCanvas"
 aria-label="The Pulse"
@@ -1711,7 +1765,7 @@ View Code
 <article class="card" data-example="labOrbit" id="labOrbit">
 <h3>The Orbit</h3>
 <p>Lissajous curves with orbital drift.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="labOrbitCanvas"
 aria-label="The Orbit"
@@ -1740,7 +1794,7 @@ id="moireInterference"
 >
 <h3>Interference grid</h3>
 <p>Two angled lattices creating moire shimmer.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="moireInterferenceCanvas"
 aria-label="Interference grid"
@@ -1809,7 +1863,7 @@ id="kineticTypography"
 >
 <h3>Kinetic typography</h3>
 <p>Letterforms that breathe with the beat.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="kineticTypographyCanvas"
 aria-label="Kinetic typography"
@@ -1874,7 +1928,7 @@ View Code
 <article class="card" data-example="dampedSine" id="dampedSine">
 <h3>Damped sine</h3>
 <p>Organic motion with exponential decay.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="dampedSineCanvas"
 aria-label="Damped sine"
@@ -1939,7 +1993,7 @@ View Code
 <article class="card" data-example="recursiveSine" id="recursiveSine">
 <h3>Recursive sine</h3>
 <p>Nested oscillators for organic drift.</p>
-<canvas
+<canvas role="img"
 class="demo-canvas"
 id="recursiveSineCanvas"
 aria-label="Recursive sine"

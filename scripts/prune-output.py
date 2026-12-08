@@ -8,7 +8,8 @@
   news sitemap (which lists every page, the 404 page included, as news)
   is removed everywhere. So is the empty CNAME ssg writes, a file
   only GitHub Pages read, with ssg's caches, build reports and
-  edge-header drafts (.meta/, .ssg-cache/, .ssg/, _headers).
+  edge-header drafts (.meta/, .ssg-cache/, .ssg/). The _headers file
+  is the site's own (static/_headers), so it is kept.
 - The 404 page is published only as the root 404.html, marked noindex,
   so /404/ is not a 200 page that search engines report as a soft 404,
   and its item is dropped from the RSS, Atom and JSON feeds. Its hreflang
@@ -28,7 +29,7 @@ from pathlib import Path
 
 NESTED_COPIES = ("sitemap.xml", "rss.xml", "news-sitemap.xml", "robots.txt", "manifest.json")
 DROPPED = (
-    "news-sitemap.xml", "CNAME", "_headers", ".ssg-plugin-cache.json",
+    "news-sitemap.xml", "CNAME", ".ssg-plugin-cache.json",
     "quality-gate-report.json", "accessibility-report.json", "wcag-compliance.json",
 )
 # ssg's build caches and edge-header drafts: never served.
@@ -37,6 +38,14 @@ NOT_FOUND = "404"
 INDEXNOW_KEY = "720bb573b55081f5e787fe7ab213776d"
 ROBOTS_META = re.compile(r'<meta name="robots" content="[^"]*">')
 HREFLANG_LINK = re.compile(r'\s*<link rel="alternate" href="[^"]*" hreflang="[^"]*"\s*/?>')
+
+
+def drop_empty_dirs(out: Path) -> None:
+    # ssg leaves an empty directory for each folder of the theme's
+    # _layouts/ (partials/); nothing is served from them.
+    for folder in sorted(out.rglob("*"), reverse=True):
+        if folder.is_dir() and not any(folder.iterdir()):
+            folder.rmdir()
 
 
 def drop_nested_copies(out: Path) -> int:
@@ -53,6 +62,7 @@ def drop_nested_copies(out: Path) -> int:
         (out / name).unlink(missing_ok=True)
     for name in DROPPED_TREES:
         shutil.rmtree(out / name, ignore_errors=True)
+    drop_empty_dirs(out)
     return removed
 
 
