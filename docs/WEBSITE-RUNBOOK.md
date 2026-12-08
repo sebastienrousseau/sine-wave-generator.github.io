@@ -77,7 +77,10 @@ sine-wave-generator.com).
   Pending: owner zone script. The zone today sends
   `Permissions-Policy: ... microphone=()`, which blocks the
   microphone demos on Examples and React quickstart; the rule must allow
-  `microphone=(self)`. The page CSP is in the theme's `<meta>`:
+  `microphone=(self)`. `static/_headers` sends the same headers with
+  `microphone=(self)`, so the workers.dev preview answers alike; the
+  zone script checks that its rule and `static/_headers` agree. The page
+  CSP is in the theme's `<meta>`:
   images from cloudcdn.pro, `media-src 'self' blob:` for the recorder.
 - [ ] Cache rule for fingerprinted assets. Pending: owner zone script.
 - [ ] WAF managed rules and the scanner/method block rule. Pending: owner

@@ -7,7 +7,7 @@
 <h1 align="center">sine-wave-generator.com</h1>
 
 <p align="center">
-  The website for Sine Wave Generator, the JavaScript library for generating animated sine waves on a canvas. Built with the Static Site Generator (ssg) and the sine-wave-generator theme.
+  The website for Sine Wave Generator, the JavaScript library for generating animated sine waves on a canvas. Built with the Static Site Generator (ssg) and the waveform theme.
 </p>
 
 <p align="center">
@@ -46,8 +46,9 @@ that differs from the release (`SHA256SUMS`).
 | Path | What it holds |
 | :--- | :--- |
 | `_posts/` | The pages: front matter and each page's HTML, ported from the 0.0.3 site |
-| `_layouts/` | The sine-wave-generator theme, copied from `themes/sine-wave-generator` in [ssg-themes](https://github.com/sebastienrousseau/ssg-themes.github.io) by `make theme-sync` |
-| `static/` | Files published at the site root: `llms.txt`, `llms-full.txt`, `_redirects` and the vendored library release |
+| `_layouts/` | The waveform theme, copied from `themes/waveform` in [ssg-themes](https://github.com/sebastienrousseau/ssg-themes.github.io) by `make theme-sync` |
+| `_data/brand.json` | The site's name, links, logo and page scripts; `scripts/brand.py` writes them into each page's front matter (ssg gives layouts no globals) and `make build` fails when a page is stale |
+| `static/` | Files published at the site root: `llms.txt`, `llms-full.txt`, `_redirects`, `_headers` (security headers, with `microphone=(self)` for the audio demos) and the vendored library release |
 | `scripts/` | The post-build steps and checks `make build` runs |
 | `worker/` | The Worker script that answers `/404` with a 404 status |
 | `wrangler.jsonc` | The Cloudflare Workers configuration |
