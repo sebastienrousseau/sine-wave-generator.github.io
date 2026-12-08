@@ -1,0 +1,8 @@
+# The 0.0.3 site served the library and its demos from the root; they
+# now live with their licence under /vendor/sine-wave-generator/0.0.3/.
+/main.js /vendor/sine-wave-generator/0.0.3/main.js 301
+/example.js /vendor/sine-wave-generator/0.0.3/example.js 301
+/audio-sync.js /vendor/sine-wave-generator/0.0.3/audio-sync.js 301
+/reactQuickstart.js /vendor/sine-wave-generator/0.0.3/reactQuickstart.js 301
+/LICENSE /vendor/sine-wave-generator/0.0.3/LICENSE 301
+/favicon.ico https://cloudcdn.pro/clients/sinewavegenerator/v1/256x256.ico 301
