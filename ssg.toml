@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+# Site configuration for sine-wave-generator.com, built with `make build`.
+# The paths are relative to the repository root.
+
+site_name = "Sine Wave Generator"
+site_title = "Sine Wave Generator - JS Canvas Animation Library"
+site_description = "A lightweight JavaScript library for animated sine wave visualizations on HTML5 Canvas, with interactive demos, an API reference and examples."
+base_url = "https://sine-wave-generator.com"
+language = "en"
+
+content_dir = "_posts"
+template_dir = "_layouts"
+output_dir = "public"
+
+[edge_headers]
+targets = ["cloudflare"]
