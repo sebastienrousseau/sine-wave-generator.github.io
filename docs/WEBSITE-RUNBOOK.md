@@ -20,6 +20,9 @@ sine-wave-generator.com).
 
 ## 1. Hosting and deploy
 
+- [x] Workers named by product and type
+  (2026-12-29: `sine-wave-generator` is now `sine-wave-generator-site` and `sine-wave-generator-preview` is now
+  `sine-wave-generator-site-preview`; earlier entries use the old names.)
 - [x] wrangler config: preview and env.production, route sine-wave-generator.com/*
   (2026-12-08: `wrangler.jsonc`, `sine-wave-generator-preview` with
   workers_dev, `env.production` `sine-wave-generator` with route
