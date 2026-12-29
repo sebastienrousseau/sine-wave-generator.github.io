@@ -60,8 +60,8 @@ Images load only from [cloudcdn.pro](https://cloudcdn.pro/).
 
 The site is served by Cloudflare Workers static assets
 (`.github/workflows/deploy-cloudflare.yml`): a dry run on pull requests, a
-preview Worker (`sine-wave-generator-preview` on workers.dev) on
-`feat/**` pushes, and the production Worker (`sine-wave-generator`, route
+preview Worker (`sine-wave-generator-site-preview` on workers.dev) on
+`feat/**` pushes, and the production Worker (`sine-wave-generator-site`, route
 `sine-wave-generator.com/*`) from `main`. Production deploys only when the
 repository variable `SINE_WAVE_GENERATOR_APEX_CUTOVER` is `true`.
 
